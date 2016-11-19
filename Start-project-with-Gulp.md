@@ -13,3 +13,9 @@ If already have node.js we can start configuring our project.
     ```
     npm install gulp -g
     ```
+5. After that we have to install gulp locally for out specific project
+    
+    Run next command.
+    ```
+    npm install gulp --save-dev
+    ```
