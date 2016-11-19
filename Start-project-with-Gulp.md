@@ -7,7 +7,8 @@ If already have node.js we can start configuring our project.
 1. Create project folder (for example `/gulp-project`)
 2. Open the `/gulp-project` folder and [run cmd from this folder](/). 
 3. Type `npm init` and run this command. Answer on the questions in cmd right as this command will finish, in you folder you'll see the `package.json` file. This config file will hold all our project dependencies.
-4. Now we have install Gulp plugin globally (if we didn't do it earlier). Run next command.
+4. Now we have install Gulp plugin globally (if we didn't do it earlier).
+    Run next command.
     ```
     npm install gulp -g
     ```
