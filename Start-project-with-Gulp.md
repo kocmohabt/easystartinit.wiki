@@ -55,7 +55,7 @@ If already have node.js we can start configuring our project.
 7. Once you'll finish installation you have to create `gulpfile.js` file in the root of your project folder and putt code bellow there.
 
    ```javascript
-   var gulp         = require('gulp'),
+var gulp         = require('gulp'),
     postcss      = require('gulp-postcss'),
     sass         = require('gulp-sass'),
     autoprefixer = require('autoprefixer'),
