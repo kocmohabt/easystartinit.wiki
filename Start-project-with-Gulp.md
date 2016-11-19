@@ -90,4 +90,4 @@ If already have node.js we can start configuring our project.
 
 8. Run gulp task for our project.
 
-Type in cmd (from root folder our project) `gulp`.
+   Type in cmd (from root folder our project) `gulp`.
